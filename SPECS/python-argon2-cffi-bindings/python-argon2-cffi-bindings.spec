@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: zhangjinqiang <jinqiang.oerv@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -8,12 +9,12 @@
 %global pypi_name argon2_cffi_bindings
 
 Name:           python-%{srcname}
-Version:        25.1.0
+Version:        26.1.0
 Release:        %autorelease
 Summary:        Low-level CFFI bindings for Argon2
 License:        MIT
 URL:            https://github.com/hynek/argon2-cffi-bindings
-#!RemoteAsset:  sha256:b957f3e6ea4d55d820e40ff76f450952807013d361a65d7f28acc0acbf29229d
+#!RemoteAsset:  sha256:63505c71542a44b68b1e38060450fb006404170da375feb31af153e7f9c6205d
 Source0:        https://files.pythonhosted.org/packages/source/a/%{pypi_name}/%{pypi_name}-%{version}.tar.gz
 BuildSystem:    pyproject
 
@@ -25,6 +26,7 @@ BuildRequires:  pkgconfig(python3)
 BuildRequires:  pyproject-rpm-macros
 BuildRequires:  python3dist(cffi)
 BuildRequires:  python3dist(pip)
+BuildRequires:  python3dist(scikit-build-core) >= 1.0
 BuildRequires:  python3dist(pytest)
 BuildRequires:  python3dist(setuptools-scm[toml])
 
