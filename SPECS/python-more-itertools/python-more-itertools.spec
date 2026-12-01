@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: Kimmy <yucheng.or@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -8,13 +9,13 @@
 %global pypi_name more_itertools
 
 Name:           python-%{srcname}
-Version:        11.0.2
+Version:        11.2.1
 Release:        %autorelease
 Summary:        More routines for operating on iterables, beyond itertools
 License:        MIT
 URL:            https://github.com/more-itertools/more-itertools
 VCS:            git:https://github.com/more-itertools/more-itertools.git
-#!RemoteAsset:  sha256:392a9e1e362cbc106a2457d37cabf9b36e5e12efd4ebff1654630e76597df804
+#!RemoteAsset:  sha256:cbf08fd0af284dc69718b9b76a8e6203df624d70209ea511e4219d350c856f63
 Source:         https://files.pythonhosted.org/packages/source/m/%{srcname}/%{pypi_name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
