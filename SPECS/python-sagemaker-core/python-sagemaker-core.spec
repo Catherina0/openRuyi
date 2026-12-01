@@ -38,6 +38,8 @@ resource chaining, auto code completion, comprehensive documentation and
 type hints to enhance the developer experience as well as productivity.
 
 %prep -a
+# Upstream tracks the overly restrictive mock dependency in sagemaker-core#331.
+sed -i 's/mock>4.0, <5.0/mock>=4.0/g' pyproject.toml
 sed -i 's/importlib-metadata<7.0,>=1.4.0/importlib-metadata>=1.4.0/g' pyproject.toml
 sed -i 's/"rich>=13.0.0, <15.0.0"/"rich>=13.0.0"/g' pyproject.toml
 sed -i 's/"protobuf>=3.12,<7.0.0"/"protobuf>=3.12"/g' pyproject.toml
