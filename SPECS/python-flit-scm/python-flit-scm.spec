@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: (C) 2025 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2025 openRuyi Project Contributors
 # SPDX-FileContributor: Zheng Junjie <zhengjunjie@iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -28,6 +29,10 @@ Provides:       python3-flit-scm = %{version}-%{release}
 %description
 A PEP 518 build backend that uses setuptools_scm to generate a version file
 from your version control system, then flit_core to build the package.
+
+%prep -a
+# Allow the flit-core 4 backend for downstream build validation.
+sed -i 's/flit-core~=3.5/flit-core>=3.5, <5/g' pyproject.toml
 
 %generate_buildrequires
 %pyproject_buildrequires
