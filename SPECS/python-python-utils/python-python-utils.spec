@@ -2,6 +2,7 @@
 # SPDX-FileCopyrightText: (C) 2025 openRuyi Project Contributors
 # SPDX-FileContributor: misaka00251 <liuxin@iscas.ac.cn>
 # SPDX-FileContributor: yyjeqhc <jialin.oerv@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -9,12 +10,12 @@
 %global pypi_name python_utils
 
 Name:           python-%{srcname}
-Version:        3.9.1
+Version:        4.0.1
 Release:        %autorelease
 Summary:        Library to provide visual progress to long running operations
 License:        BSD-3-Clause
 URL:            https://github.com/WoLpH/python-utils
-#!RemoteAsset:  sha256:eb574b4292415eb230f094cbf50ab5ef36e3579b8f09e9f2ba74af70891449a0
+#!RemoteAsset:  sha256:4e8e8ecaba3862f843a60c1982c99cda23b522f417006a807996a876c18beb8d
 Source0:        https://files.pythonhosted.org/packages/source/p/%{srcname}/%{pypi_name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
@@ -41,6 +42,10 @@ make common patterns shorter and easier. This module makes it easy to
 execute common tasks in Python scripts such as converting text to numbers
 and making sure a string is in unicode or bytes format.
 
+%prep -a
+# Allow the distribution's newer uv-build during RPM builds.
+sed -i 's/uv_build>=0.11,<0.13/uv_build>=0.11,<0.14/; s/uv-build>=0.12.1,<0.13/uv-build>=0.12.1,<0.14/' pyproject.toml
+
 %generate_buildrequires
 %pyproject_buildrequires -r
 
@@ -50,7 +55,7 @@ and making sure a string is in unicode or bytes format.
 %pytest -o "addopts=" --ignore _python_utils_tests/test_logger.py --ignore python_utils/loguru.py
 
 %files -f %{pyproject_files}
-%doc README.rst
+%doc README.md
 
 %changelog
 %autochangelog
