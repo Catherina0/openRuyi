@@ -1,19 +1,20 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: Kimmy <yucheng.or@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global srcname sigstore
 
 Name:           python-%{srcname}
-Version:        4.4.0
+Version:        4.6.0
 Release:        %autorelease
 Summary:        Python tool for signing and verifying artifacts with Sigstore
 License:        Apache-2.0
 URL:            https://github.com/sigstore/sigstore-python
 VCS:            git:https://github.com/sigstore/sigstore-python.git
-#!RemoteAsset:  sha256:20ffe791c1fa33ce62148c0291b46280d29c1910964d9afac419e9b1a8afc56b
+#!RemoteAsset:  sha256:dc9a7bd0e35ee381a6f70281f520f858d12b34a997c023f7dec835c0095a5067
 Source0:        https://files.pythonhosted.org/packages/source/s/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
@@ -23,9 +24,8 @@ BuildOption(check):  %{srcname}
 
 BuildRequires:  pyproject-rpm-macros
 BuildRequires:  pkgconfig(python3)
-BuildRequires:  python3dist(cryptography) >= 42
-BuildRequires:  python3dist(flit-core) >= 3.2
-BuildRequires:  python3dist(flit-core) < 4
+BuildRequires:  python3dist(cryptography) >= 47
+BuildRequires:  python3dist(uv-build) >= 0.12.0
 BuildRequires:  python3dist(id) >= 1.1
 BuildRequires:  python3dist(platformdirs) >= 4.2
 BuildRequires:  python3dist(platformdirs) < 5
