@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: Kimmy <yucheng.or@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -32,6 +33,8 @@ Provides:       python3-%{srcname} = %{version}-%{release}
 %description
 securesystemslib provides cryptographic key, signature, and canonical JSON
 helpers shared by The Update Framework and other secure software systems.
+
+%pyproject_extras_subpkg -n python-%{srcname} crypto
 
 %generate_buildrequires
 %pyproject_buildrequires
