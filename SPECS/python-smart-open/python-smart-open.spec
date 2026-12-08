@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: yyjeqhc <jialin.oerv@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -8,12 +9,12 @@
 %global pypi_name smart_open
 
 Name:           python-%{srcname}
-Version:        7.6.1
+Version:        8.0.1
 Release:        %autorelease
 Summary:        Python utils for streaming large files
 License:        MIT
 URL:            https://github.com/piskvorky/smart_open
-#!RemoteAsset:  sha256:4347996e7ba21db7cd1e059632e0b30395407e4f6c660d2ddffc8f2a9ae5f990
+#!RemoteAsset:  sha256:18b1c4496003c6902be17c15f032b5c319f307c89c6ae9e6b028b508bed8b2cf
 Source0:        https://files.pythonhosted.org/packages/source/s/%{pypi_name}/%{pypi_name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
@@ -40,7 +41,7 @@ HTTPS, SFTP, or local filesystem.
 %pyproject_buildrequires
 
 %files -f %{pyproject_files}
-%doc README.rst
+%doc README.md
 %license LICENSE
 
 %changelog
