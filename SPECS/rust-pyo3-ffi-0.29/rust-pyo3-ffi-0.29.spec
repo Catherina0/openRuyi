@@ -4,16 +4,16 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name pyo3-ffi
-%global full_version 0.29.0
+%global full_version 0.29.2
 %global pkgname pyo3-ffi-0.29
 
 Name:           rust-pyo3-ffi-0.29
-Version:        0.29.0
+Version:        0.29.2
 Release:        %autorelease
 Summary:        Rust crate "pyo3-ffi"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/pyo3/pyo3
-#!RemoteAsset:  sha256:ca85c467da1bbc8d866eea5deff9cf29ea5f7785054a17da36e65bda9c05845b
+#!RemoteAsset:  sha256:e591a95526fead067432c3b3a33fc74770b87b1e04e73671090d9c2055a2b327
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
@@ -21,7 +21,8 @@ BuildSystem:    rustcrates
 BuildRequires:  rust-rpm-macros
 
 Requires:       crate(libc-0.2/default) >= 0.2.62
-Requires:       crate(pyo3-build-config-0.29) >= 0.29.0
+Requires:       crate(pyo3-build-config-0.29) >= 0.29.2
+
 Provides:       crate(%{pkgname}) = %{version}
 Provides:       crate(%{pkgname}/abi3) = %{version}
 Provides:       crate(%{pkgname}/abi3-py310) = %{version}
@@ -42,8 +43,8 @@ Source code for takopackized Rust crate "pyo3-ffi"
 %package     -n %{name}+extension-module
 Summary:        Python-API bindings for the PyO3 ecosystem - feature "extension-module"
 Requires:       crate(%{pkgname}) = %{version}
-Requires:       crate(pyo3-build-config-0.29) >= 0.29.0
-Requires:       crate(pyo3-build-config-0.29/extension-module) >= 0.29.0
+Requires:       crate(pyo3-build-config-0.29) >= 0.29.2
+Requires:       crate(pyo3-build-config-0.29/extension-module) >= 0.29.2
 Provides:       crate(%{pkgname}/extension-module) = %{version}
 
 %description -n %{name}+extension-module
@@ -52,8 +53,8 @@ This metapackage enables feature "extension-module" for the Rust pyo3-ffi crate,
 %package     -n %{name}+generate-import-lib
 Summary:        Python-API bindings for the PyO3 ecosystem - feature "generate-import-lib"
 Requires:       crate(%{pkgname}) = %{version}
-Requires:       crate(pyo3-build-config-0.29) >= 0.29.0
-Requires:       crate(pyo3-build-config-0.29/generate-import-lib) >= 0.29.0
+Requires:       crate(pyo3-build-config-0.29) >= 0.29.2
+Requires:       crate(pyo3-build-config-0.29/generate-import-lib) >= 0.29.2
 Provides:       crate(%{pkgname}/generate-import-lib) = %{version}
 
 %description -n %{name}+generate-import-lib
