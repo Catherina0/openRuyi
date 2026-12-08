@@ -1,19 +1,20 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: Gui-Yue <xiangwei.riscv@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global srcname unicodedata2
 
 Name:           python-%{srcname}
-Version:        17.0.1
+Version:        18.0.0
 Release:        %autorelease
 Summary:        Unicodedata backport updated to the latest Unicode version
 License:        Apache-2.0
 URL:            https://github.com/fonttools/unicodedata2
 VCS:            git:https://github.com/fonttools/unicodedata2
-#!RemoteAsset:  sha256:d79943d153f5f6bfbe3f55a5ec611985184bda37fcedb3ecc75322d82ae6ad3b
+#!RemoteAsset:  sha256:a9536291a5204caf6423ca7c56131d44f2aafc2fada35ff3a5eac82f7f8c62a7
 Source0:        https://files.pythonhosted.org/packages/source/u/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildSystem:    pyproject
 
