@@ -4,16 +4,16 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name pyo3-macros-backend
-%global full_version 0.29.0
+%global full_version 0.29.2
 %global pkgname pyo3-macros-backend-0.29
 
 Name:           rust-pyo3-macros-backend-0.29
-Version:        0.29.0
+Version:        0.29.2
 Release:        %autorelease
 Summary:        Rust crate "pyo3-macros-backend"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/pyo3/pyo3
-#!RemoteAsset:  sha256:4ca3a1557399783172dc5bf39cfca835157732532cba56b71d2292161e53b362
+#!RemoteAsset:  sha256:571575aa3749fa6216757dd47d2a3e7ef360f329a40f0666a9fbd14889024952
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
@@ -30,6 +30,7 @@ Requires:       crate(syn-2/full) >= 2.0.59
 Requires:       crate(syn-2/parsing) >= 2.0.59
 Requires:       crate(syn-2/printing) >= 2.0.59
 Requires:       crate(syn-2/visit-mut) >= 2.0.59
+
 Provides:       crate(%{pkgname}) = %{version}
 Provides:       crate(%{pkgname}/default) = %{version}
 Provides:       crate(%{pkgname}/experimental-async) = %{version}
