@@ -2,20 +2,21 @@
 # SPDX-FileCopyrightText: (C) 2025 openRuyi Project Contributors
 # SPDX-FileContributor: Zheng Junjie <zhengjunjie@iscas.ac.cn>
 # SPDX-FileContributor: misaka00251 <liuxin@iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global srcname trove_classifiers
 
 Name:           python-trove-classifiers
-Version:        2025.8.26.11
+Version:        2026.6.1.19
 Release:        %autorelease
 Summary:        Canonical source for classifiers on PyPI (pypi.org)
 License:        Apache-2.0
 URL:            https://github.com/pypa/trove-classifiers
 # TODO: Use %%{pypi_source %%{srcname} %%{version}} in the future - 251
 #       Otherwise https://files.pythonhosted.org/packages/source/a/abc/%%{srcname}-%%{version}.tar.gz
-#!RemoteAsset:  sha256:e73efff317c492a7990092f9c12676c705bf6cfe40a258a93f63f4b4c9941432
+#!RemoteAsset:  sha256:c5132b4b61a829d11cfbd2d72e97f20a45ed6edb95e45c5efdeb5e00836b2745
 Source0:        https://files.pythonhosted.org/packages/source/t/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
@@ -23,7 +24,7 @@ BuildSystem:    pyproject
 # Drop dependency on calver which is not packaged
 # This patch is rebased version of upstream PR:
 # https://github.com/pypa/trove-classifiers/pull/126/commits/809156bb35852bcaa1c753e0165f1814f2bcedf6
-Patch0:          0001-Move-to-PEP-621-declarative-metadata.patch
+Patch0:         0001-Move-to-PEP-621-declarative-metadata.patch
 
 BuildOption(install):  trove_classifiers
 
