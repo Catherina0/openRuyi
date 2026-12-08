@@ -2,6 +2,7 @@
 # SPDX-FileCopyrightText: (C) 2025 openRuyi Project Contributors
 # SPDX-FileContributor: Zheng Junjie <zhengjunjie@iscas.ac.cn>
 # SPDX-FileContributor: misaka00251 <liuxin@iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
@@ -22,12 +23,12 @@ Name:           python-%{srcname}-bootstrap
 %else
 Name:           python-%{srcname}
 %endif
-Version:        25.0
+Version:        26.2
 Release:        %autorelease
 Summary:        Core utilities for Python packages
 License:        BSD-2-Clause OR Apache-2.0
 URL:            https://github.com/pypa/packaging
-#!RemoteAsset:  sha256:15b6ba95eb12d8f99dcf215ea37cbea16812ef28358e8ef3d9344acb827acac1
+#!RemoteAsset:  sha256:24d24b249ba8fb0213ac046d8e2c1cecf6b1013311a5febfb87a02093ef2c991
 Source:         %{url}/archive/%{version}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 
