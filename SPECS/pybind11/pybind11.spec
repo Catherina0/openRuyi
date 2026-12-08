@@ -1,18 +1,19 @@
 # SPDX-FileCopyrightText: (C) 2026 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2026 openRuyi Project Contributors
 # SPDX-FileContributor: yyjeqhc <jialin.oerv@isrc.iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global srcname pybind11
 
 Name:           pybind11
-Version:        3.0.1
+Version:        3.1.0
 Release:        %autorelease
 Summary:        Seamless operability between C++11 and Python
 License:        BSD-3-Clause
 URL:            https://github.com/pybind/pybind11
-#!RemoteAsset:  sha256:9c0f40056a016da59bab516efb523089139fcc6f2ba7e4930854c61efb932051
+#!RemoteAsset:  sha256:a1cc06b524ab3edca51f8ad3895f9c4fa20b8b19283173dff4ae781449dc9639
 Source:         https://files.pythonhosted.org/packages/source/p/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildSystem:    cmake
 
@@ -22,9 +23,9 @@ BuildOption(conf):  -DUSE_PYTHON_INCLUDE_DIR=FALSE
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  pyproject-rpm-macros
-BuildRequires:  python3-devel
+BuildRequires:  pkgconfig(python3)
 BuildRequires:  python3dist(pip)
-BuildRequires:  python3dist(scikit-build-core)
+BuildRequires:  python3dist(scikit-build-core) >= 0.11.2
 BuildRequires:  python3dist(tomlkit)
 BuildRequires:  python3dist(build)
 BuildRequires:  python3dist(pytest)
