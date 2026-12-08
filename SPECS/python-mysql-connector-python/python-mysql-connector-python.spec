@@ -27,6 +27,8 @@ BuildSystem:    pyproject
 
 # Force pure Python wheel when C extension is disabled.
 Patch2000:      2000-pure-python-wheel.patch
+# Preserve TLS version selection when legacy OpenSSL protocol constants are absent.
+Patch2001:      2001-handle-missing-tls-protocol-constants.patch
 
 BuildOption(install):  -l mysql
 # Skip OCI auth plugins: Package 'oci' is not installed.
