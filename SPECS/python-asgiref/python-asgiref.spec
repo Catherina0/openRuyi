@@ -1,18 +1,19 @@
 # SPDX-FileCopyrightText: (C) 2025 Institute of Software, Chinese Academy of Sciences (ISCAS)
 # SPDX-FileCopyrightText: (C) 2025 openRuyi Project Contributors
 # SPDX-FileContributor: Zheng Junjie <zhengjunjie@iscas.ac.cn>
+# SPDX-FileContributor: Zitao Zhou <zitao.oerv@isrc.iscas.ac.cn>
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global srcname asgiref
 
 Name:           python-%{srcname}
-Version:        3.11.1
+Version:        3.12.1
 Release:        %autorelease
 Summary:        ASGI specs, helper code, and adapters
 License:        BSD-3-Clause AND Apache-2.0
 URL:            https://github.com/django/asgiref
-#!RemoteAsset:  sha256:5f184dc43b7e763efe848065441eac62229c9f7b0475f41f80e207a114eda4ce
+#!RemoteAsset:  sha256:59dcb51c272ad209d59bed5708a64a333083e86017d7fcdd67498eeab7784340
 Source0:        https://files.pythonhosted.org/packages/source/a/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
